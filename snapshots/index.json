@@ -1,5 +1,18 @@
 [
   {
+    "time": "2026-12-02T00:18:28+08:00",
+    "status": "ok",
+    "stats": {
+      "indices": 6,
+      "industry": 30,
+      "concept": 30,
+      "stocks": 12,
+      "hist_ok": 8,
+      "hist_fail": 12
+    },
+    "file": "snapshots/2026-12-02-0018.json"
+  },
+  {
     "time": "2026-12-01T12:19:24+08:00",
     "status": "ok",
     "stats": {
@@ -765,18 +778,5 @@
       "hist_fail": 6
     },
     "file": "snapshots/2026-10-26-0118.json"
-  },
-  {
-    "time": "2026-10-25T12:58:31+08:00",
-    "status": "ok",
-    "stats": {
-      "indices": 6,
-      "industry": 30,
-      "concept": 30,
-      "stocks": 12,
-      "hist_ok": 3,
-      "hist_fail": 17
-    },
-    "file": "snapshots/2026-10-25-1258.json"
   }
 ]
